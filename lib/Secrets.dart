@@ -1,0 +1,1 @@
+const openweatherAPIKey = "6e72ee4a8e86a2678f095d47e60239c0";
